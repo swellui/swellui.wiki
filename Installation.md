@@ -19,3 +19,7 @@ import { CommerceProvider } from "swellui/react";
     <Components>
  </CommerceProvider>
 ```
+
+Anything nested inside of the CommerceProvider will have access to the SwellUI hooks and swell-js.
+
+You're ready to go!
