@@ -1,1 +1,1 @@
-Welcome to the swellui wiki!
+Welcome to the SwellUI wiki!
